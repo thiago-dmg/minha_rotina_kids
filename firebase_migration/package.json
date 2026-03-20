@@ -1,0 +1,16 @@
+{
+  "name": "minha-rotina-firebase-migration",
+  "version": "1.0.0",
+  "description": "Script one-shot para exportar dados do Firebase (Firestore + Storage) e ficar 100% sem Firebase.",
+  "type": "module",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "export-firestore": "node migrate.js --firestore-only",
+    "export-storage": "node migrate.js --storage-only",
+    "export-auth": "node migrate.js --auth-only",
+    "import-for-backend": "node import-for-backend.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}

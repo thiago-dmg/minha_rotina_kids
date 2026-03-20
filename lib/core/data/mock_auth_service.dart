@@ -1,7 +1,11 @@
+import 'repositories/auth_repository.dart';
+
 /// Serviço de autenticação mock. Substituir por chamadas ao backend C# (ex.: AuthRepository).
 class MockAuthService {
+  /// TODO: quando integrar autenticação real, validar contra o backend.
+  /// Por enquanto aceita qualquer e-mail e senha (desenvolvimento).
   Future<bool> login(String email, String password) async {
-    await Future.delayed(const Duration(milliseconds: 500));
+    await Future.delayed(const Duration(milliseconds: 300));
     return true;
   }
 
@@ -10,8 +14,14 @@ class MockAuthService {
     return true;
   }
 
-  Future<void> forgotPassword(String email) async {
+  Future<ForgotPasswordResult> forgotPassword(String email) async {
     await Future.delayed(const Duration(milliseconds: 500));
+    return const ForgotPasswordResult(success: true, message: 'Link enviado.');
+  }
+
+  Future<ResetPasswordResult> resetPassword(String token, String newPassword) async {
+    await Future.delayed(const Duration(milliseconds: 500));
+    return const ResetPasswordResult(success: true, message: 'Senha alterada.');
   }
 
   void logout() {}

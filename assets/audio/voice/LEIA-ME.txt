@@ -1,0 +1,55 @@
+Áudios de voz (tarefas padrão, incentivo e respiração)
+======================================================
+
+O app não chama mais a API ElevenLabs. Coloque aqui os MP3s gerados uma vez
+(por exemplo na dashboard da ElevenLabs ou outro TTS) com os textos abaixo.
+
+Tarefas padrão (8 arquivos)
+---------------------------
+task_acordar.mp3
+  "Bom dia! É hora de acordar!"
+
+task_escovar_os_dentes.mp3
+  "Vamos escovar os dentes para ficarem limpinhos e brilhantes."
+
+task_tomar_cafe.mp3
+  "Hora do café da manhã! Vamos comer algo gostoso e saudável."
+
+task_brincar.mp3
+  "Agora é hora de brincar e se divertir!"
+
+task_almocar.mp3
+  "Está na hora do almoço. Vamos comer com calma e aproveitar."
+
+task_descansar.mp3
+  "Hora de descansar um pouquinho para renovar as energias."
+
+task_jantar.mp3
+  "Chegou a hora do jantar. Vamos comer juntos!"
+
+task_dormir.mp3
+  "Boa noite! É hora de dormir e ter bons sonhos."
+
+
+Mensagem de incentivo (1 arquivo)
+---------------------------------
+encouragement.mp3
+  "Poxa que pena! Você já conquistou os pontos dessa tarefa hoje. Aguarde até o próximo dia para ganhar mais pontos. Continue assim, você está indo muito bem!"
+
+
+Respiração Mágica (4 arquivos)
+-------------------------------
+breathing_inhale.mp3
+  "Inspire bem devagar, sentindo o ar entrar suavemente."
+
+breathing_hold.mp3
+  "Segure um pouquinho e sinta seu corpo relaxar agora."
+
+breathing_exhale.mp3
+  "Solte o ar devagar e deixe as preocupações irem embora."
+
+breathing_complete.mp3
+  "Muito bem! Você respirou com calma. Agora seu corpo está mais relaxado e sua mente mais tranquila."
+
+
+Formato: MP3. Nomes exatamente como acima (minúsculas, underscores).

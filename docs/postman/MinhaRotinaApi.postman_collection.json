@@ -1,0 +1,1216 @@
+{
+  "info": {
+    "_postman_id": "9afdde35-4662-43ba-9d5e-93b76afdb9d5",
+    "name": "MinhaRotinaApi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "26465043"
+  },
+  "item": [
+    {
+      "name": "Parent",
+      "item": [
+        {
+          "name": "Get All Parents",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiIxNjE0YWVkNy01ZjcwLTRkMTEtODVhZC1kYWIxNGJkZTU3MjEiLCJuYmYiOjE3NzIwNTg0NTUsImV4cCI6MTc3MjA4NzI1NSwiaWF0IjoxNzcyMDU4NDU1fQ.JaVpiagbtNomKgRx_EGjLwz6Wo5r_epaMYJHfOmmbY4",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/parents",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "parents"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Parent By Id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Carlos\",\r\n  \"email\": \"carlos@email.com\",\r\n  \"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/parents/c2b3f775-dda2-461e-bc09-13e4933d652e",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "parents",
+                "c2b3f775-dda2-461e-bc09-13e4933d652e"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Parent",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Pindaiba\",\r\n  \"email\": \"zeze@gmail.com\",\r\n  \"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/parents",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "parents"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Parent",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Pindaiba\",\r\n  \"email\": \"zeze@gmail.com\",\r\n  \"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/parents/{{parentId}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "parents",
+                "{{parentId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Parent",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/parents/{{parentId}}",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "parents",
+                "{{parentId}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Child",
+      "item": [
+        {
+          "name": "Create Child",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiI3MGFhYzk1NC04ZjdjLTQ3MTUtOWZlMy1kMjFlNzE3N2NkZDAiLCJuYmYiOjE3NzI1NTc3NjksImV4cCI6MTc3MjU4NjU2OSwiaWF0IjoxNzcyNTU3NzY5fQ.TgJNOJnBCVbSUjp7JcDQBJEQk1ps7y3t87xfy6Xj3zc",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiJmOTNiNjJjZi03MjY4LTQxYmItOTZlZC1iNWNjMjIzZWQ4NzEiLCJuYmYiOjE3NzI0MTY5MzUsImV4cCI6MTc3MjQ0NTczNSwiaWF0IjoxNzcyNDE2OTM1fQ.NJbibBQpswffBnAa0pKuaJ7246zVZTrPxGzZr-qv9WE",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Name",
+                  "value": "Jubileuzinho",
+                  "type": "text",
+                  "uuid": "faaf2180-8af7-487f-89f7-c53676cabce2"
+                },
+                {
+                  "key": "avatar",
+                  "type": "file",
+                  "uuid": "66f2ce27-13f6-4e4d-964f-4270f716be34",
+                  "src": "/C:/Users/thiagomaia/Downloads/logo-kids-DMhjMEVx.png"
+                },
+                {
+                  "key": "BirthDate",
+                  "value": "2020-03-01",
+                  "type": "text",
+                  "uuid": "9faf337e-93cb-4d2e-a0ac-e5189e31bdc6"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children"
+              ],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Jubileuzinho",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "avatarUrl",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Child",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiIxNjE0YWVkNy01ZjcwLTRkMTEtODVhZC1kYWIxNGJkZTU3MjEiLCJuYmYiOjE3NzIwNTg0NTUsImV4cCI6MTc3MjA4NzI1NSwiaWF0IjoxNzcyMDU4NDU1fQ.JaVpiagbtNomKgRx_EGjLwz6Wo5r_epaMYJHfOmmbY4",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Imp1Y2FAZW1haWwuY29tIiwiUGFyZW50SWQiOiIwZjM2ZWJmYi01NWI5LTQxNDItYTFkMC02YWYwOWJmY2MxMWQiLCJuYmYiOjE3NzE5ODQ4MTUsImV4cCI6MTc3MjAxMzYxNSwiaWF0IjoxNzcxOTg0ODE1fQ.5GAe_r6LyhtjUPcGbaPpExWhTCly92C3YE7InLguOUo",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Juliano\",\r\n  \"birthDate\": \"2010-02-01\",\r\n  \"avatarUrl\": \"\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Child",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiIxNjE0YWVkNy01ZjcwLTRkMTEtODVhZC1kYWIxNGJkZTU3MjEiLCJuYmYiOjE3NzIwNTg0NTUsImV4cCI6MTc3MjA4NzI1NSwiaWF0IjoxNzcyMDU4NDU1fQ.JaVpiagbtNomKgRx_EGjLwz6Wo5r_epaMYJHfOmmbY4",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Imp1Y2FAZW1haWwuY29tIiwiUGFyZW50SWQiOiIwZjM2ZWJmYi01NWI5LTQxNDItYTFkMC02YWYwOWJmY2MxMWQiLCJuYmYiOjE3NzE5ODQ4MTUsImV4cCI6MTc3MjAxMzYxNSwiaWF0IjoxNzcxOTg0ODE1fQ.5GAe_r6LyhtjUPcGbaPpExWhTCly92C3YE7InLguOUo",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get My Child",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImJ1c3NvbGFkZXZAZ21haWwuY29tIiwiUGFyZW50SWQiOiI5NWFlNmQ1ZS00YjgwLTQ2ODAtODljYS0yYjQ3NjU4MGQ5NzIiLCJuYmYiOjE3NzIwNDQxMTIsImV4cCI6MTc3MjA3MjkxMSwiaWF0IjoxNzcyMDQ0MTEyfQ.SM56cl1Rm7EEknjKY9L8KwBJ4OwH9485HWJCoL4qJF0",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Pedro\",\r\n  \"birthDate\": \"2024-02-01\",\r\n  \"avatarUrl\": \"\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/me",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "TaskTemplate",
+      "item": [
+        {
+          "name": "Create Task (Child)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Jogar CS\",\r\n  \"time\": \"20:30:00\",\r\n  \"points\": 25,\r\n  \"emoji\": \"😬\",\r\n  \"sortOrder\": 2,\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/f9f7ed66-2fed-417f-8b44-0398bdf3d8fa/tasks",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "f9f7ed66-2fed-417f-8b44-0398bdf3d8fa",
+                "tasks"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Complete Task (Daily)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"date\": \"2026-02-23\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks/97894a61-6dac-40f0-a4a1-39a3893f5b8e/complete",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks",
+                "97894a61-6dac-40f0-a4a1-39a3893f5b8e",
+                "complete"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Task (Child)",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Lavar a louça\",\r\n  \"time\": \"13:30:00\",\r\n  \"points\": 7,\r\n  \"emoji\": \"😬\",\r\n  \"sortOrder\": 2,\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks/f81c74d7-c355-4851-8406-67a4b8c2b04c",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks",
+                "f81c74d7-c355-4851-8406-67a4b8c2b04c"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Task (Child)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks/387b5b9a-6aa2-442e-b1a9-6ca53d2749c1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks",
+                "387b5b9a-6aa2-442e-b1a9-6ca53d2749c1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Tasks (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Tasks By Day",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks/day/2026-02-23",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks",
+                "day",
+                "2026-02-23"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Task By Id (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/tasks/f81c74d7-c355-4851-8406-67a4b8c2b04c",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "tasks",
+                "f81c74d7-c355-4851-8406-67a4b8c2b04c"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Rewards",
+      "item": [
+        {
+          "name": "Create Reward (Child)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Assistir TV\",\r\n  \"costPoints\": 10,\r\n  \"emoji\": \"🎮\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/f9f7ed66-2fed-417f-8b44-0398bdf3d8fa/rewards",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "f9f7ed66-2fed-417f-8b44-0398bdf3d8fa",
+                "rewards"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Redeem Reward (Child)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/631764a4-b6e6-4643-80f7-0d231ce1f38f/redeem",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "631764a4-b6e6-4643-80f7-0d231ce1f38f",
+                "redeem"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Reward (Child)",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"30 minutos de musica\",\r\n  \"costPoints\": 20,\r\n  \"emoji\": \"𝄞𝄢\",\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/ed8afbe9-5f78-4b57-b26c-45e6cf4796d6",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "ed8afbe9-5f78-4b57-b26c-45e6cf4796d6"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Rewards (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Points Balance (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/points",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "points"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Reward By Id (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/631764a4-b6e6-4643-80f7-0d231ce1f38f",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "631764a4-b6e6-4643-80f7-0d231ce1f38f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Reward By Id (Child) Copy",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/ed8afbe9-5f78-4b57-b26c-45e6cf4796d6",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "ed8afbe9-5f78-4b57-b26c-45e6cf4796d6"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "item": [
+        {
+          "name": "Get History (Child)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/rewards/statement?startDate=2026-02-01&endDate=2026-02-28",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "rewards",
+                "statement"
+              ],
+              "query": [
+                {
+                  "key": "startDate",
+                  "value": "2026-02-01"
+                },
+                {
+                  "key": "endDate",
+                  "value": "2026-02-28"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "item": [
+        {
+          "name": "Create Message",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"text\": \"Teste 3\",\r\n  \"reference\": \"Thy\",\r\n  \"isDefault\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/messages",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "messages"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Messages",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/messages",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "messages"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Message By Id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/messages/40f52152-dd48-4cf3-899e-36d83ee851e8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "messages",
+                "40f52152-dd48-4cf3-899e-36d83ee851e8"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Random Message",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/message/random",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "message",
+                "random"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Next Message",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/message/next?currentId=61152b95-9815-410c-b83a-93d07d123ec9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "message",
+                "next"
+              ],
+              "query": [
+                {
+                  "key": "currentId",
+                  "value": "61152b95-9815-410c-b83a-93d07d123ec9"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Message",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"text\": \"Bem vindos Chicos\",\r\n  \"reference\": \"Dad\",\r\n  \"isDefault\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/messages/40f52152-dd48-4cf3-899e-36d83ee851e8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "messages",
+                "40f52152-dd48-4cf3-899e-36d83ee851e8"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Message By Id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/messages/40f52152-dd48-4cf3-899e-36d83ee851e8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "messages",
+                "40f52152-dd48-4cf3-899e-36d83ee851e8"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Daily Mood",
+      "item": [
+        {
+          "name": "Save Mood",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"mood\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/mood",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "mood"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Mood Day",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"mood\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/children/0187c8cf-7433-4b6d-abf2-4db80dac9724/mood/today",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "children",
+                "0187c8cf-7433-4b6d-abf2-4db80dac9724",
+                "mood",
+                "today"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Support",
+      "item": [
+        {
+          "name": "Send Message",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"childName\": \"Daniel\",\r\n  \"email\": \"daniel@email.com\",\r\n  \"message\": \"Estou com dúvida sobre as recompensas.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/support",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "support"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"bussoladev@gmail.com\",\r\n  \"password\": \"000000\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Forgot Password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"bussoladev@gmail.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/forgot-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "forgot-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reset Password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"token\": \"TOKEN_QUE_VEIO_NO_EMAIL\",\r\n  \"newPassword\": \"NovaSenha123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/reset-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5170",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "reset-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verify Email",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/verify-email?token=c8579d91-d80e-4a82-b381-fbddc56cc97e",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "7112",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "verify-email"
+              ],
+              "query": [
+                {
+                  "key": "token",
+                  "value": "c8579d91-d80e-4a82-b381-fbddc56cc97e"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

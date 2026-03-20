@@ -1,0 +1,8 @@
+# Nunca commitar chave do Firebase
+service-account.json
+
+# Dados exportados (podem ser grandes)
+output/
+for_backend/
+
+node_modules/

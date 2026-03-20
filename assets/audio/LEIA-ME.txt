@@ -1,0 +1,7 @@
+Música infantil (play na home)
+==============================
+
+kids_song.mp3 = "Happy - happy music" (NastelBom), Pixabay.
+Licença: kids_song_license.txt (Pixabay Content License).
+
+Na home, o botão verde (play) inicia a música; toque de novo para pausar e de novo para continuar.

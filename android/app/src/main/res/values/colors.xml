@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cor de fundo da tela de abertura (igual ao app) -->
+    <color name="splash_background">#F8F8FA</color>
+</resources>
